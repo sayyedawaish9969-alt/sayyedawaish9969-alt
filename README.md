@@ -12,7 +12,7 @@
 
 ---
 
-### 🚀 About Me
+###  About Me
 
 I'm the Co-Founder of **[MORVIQ Media](https://morviq.com)**, a creator-led influencer marketing agency based in Mumbai, India—helping **AI & Tech**, **Beauty & Skincare**, **Health & Fitness**, and **Food & Beverage** brands turn attention into demand.
 
